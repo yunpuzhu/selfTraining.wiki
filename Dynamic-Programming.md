@@ -1,6 +1,7 @@
 ### The Dynamic Programming Framework
 To solve a DP problem, we need to combine 3 things:
 1. A function or data structure that will compute/contain the answer to the problem for every given state
+
 First, we need to decide on state variables. As a reminder, state variables should be fully capable of describing a scenario.
 1. A recurrence relation to transition between states
 1. Base cases, so that our recurrence relation doesn't go on infinitely
